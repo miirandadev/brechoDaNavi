@@ -1,0 +1,143 @@
+.container-cabecalho {
+    border-bottom: 1px solid #fff;
+}
+
+.a-lock {
+    display: flex;
+    font-size: 15px;
+    align-items: center;
+    max-width: 60%;
+}
+
+.a-lock .fa-solid {
+    color: rgb(173, 74, 90) ;
+    font-size: 30px;
+}
+
+.a-lock h3 {
+    color: #f5f2ef;
+}
+
+.modal-lgpd {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background-color: rgba(0,0,0,0.6);
+    z-index: 9999;
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-lgpd.active {
+    display: flex;
+}
+
+.modal-content {
+    background-color: #f5f2ef;
+    padding: 25px;
+    width: 90%;
+    max-width: 400px;
+    border-radius: 10px;
+    text-align: center;
+    position: relative;
+}
+
+.modal-content h2 {
+    margin-bottom: 15px;
+}
+
+.modal-content p {
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.close-modal {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+.container-main {
+    background-color: #f5f2ef;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center; 
+    text-align: center;
+    gap: 20px;
+    min-height: 60vh;
+}
+
+.container-main i {
+    font-size: 35px;
+    color: rgb(173, 74, 90);
+}
+
+.container-main h2, p {
+    margin-bottom:20px;
+}
+
+.container-main a {
+    background-color: rgb(173, 74, 90);
+    color: #f5f2ef;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.container-main a:hover {
+    background-color: rgb(133, 58, 71);
+}
+
+.footer {
+    display: flex;
+    justify-content: center;
+    gap: 20%;
+    align-items: center;
+    padding: 10px;
+}
+
+.footer .atendimento {
+    text-align: center;
+}
+
+.footer h2 {
+    font-size: 18px;
+    margin-bottom:10px ;
+}
+
+.footer .telefone {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    justify-content: center;
+}
+
+.footer .telefone i {
+    color: rgb(133, 58, 71);
+}
+
+.footer .telefone a {
+    color: rgb(133, 58, 71);
+}
+
+.footer h3 {
+    color: rgb(37, 36, 36);
+}
+
+.carrinho-com-produtos {
+    display: none;
+}
+
+.content {
+    text-align: center;
+    padding: 80px 20px;
+    color: #666;
+}
+
+.content i {
+    font-size: 48px;
+    margin-bottom: 20px;
+    color: rgb(173, 74, 90);
+}
